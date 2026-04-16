@@ -23,6 +23,7 @@ if __name__ == "__main__":
 
     # Forger: Genesis
     post_transaction(exchange, jane, 100, "EXCHANGE")
+    post_transaction(exchange, jane, 200, "EXCHANGE")
     post_transaction(exchange, john, 100, "EXCHANGE")
     post_transaction(exchange, john, 10, "EXCHANGE")
     post_transaction(jane, jane, 25, "STAKE")
